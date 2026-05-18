@@ -1,0 +1,7 @@
+{
+  "name": "ac-alex",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

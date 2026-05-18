@@ -1,0 +1,60 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title> AC - Alex </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">AC - Alex</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div>
+    <p>Temperatura média do primeiro mês:</p>
+    <ion-range
+      [(ngModel)]="mes1"
+      min="-20"
+      max="55"
+      step="1"
+      [pin]="true"
+      [pinFormatter]="pinFormatter"
+    >
+    </ion-range>
+    <p>Temperatura média do segundo mês:</p>
+    <ion-range
+      [(ngModel)]="mes2"
+      min="-20"
+      max="55"
+      step="1"
+      [pin]="true"
+      [pinFormatter]="pinFormatter"
+    >
+    </ion-range>
+    <p>Temperatura média do terceiro mês:</p>
+    <ion-range
+      [(ngModel)]="mes3"
+      min="-20"
+      max="55"
+      step="1"
+      [pin]="true"
+      [pinFormatter]="pinFormatter"
+    >
+    </ion-range>
+    <p>Temperatura média do quarto mês:</p>
+    <ion-range
+      [(ngModel)]="mes4"
+      min="-20"
+      max="55"
+      step="1"
+      [pin]="true"
+      [pinFormatter]="pinFormatter"
+    >
+    </ion-range>
+  </div>
+
+  <ion-button expand="block" (click)="sugerirCultura()"
+    >Sugerir Cultura</ion-button
+  >
+</ion-content>
